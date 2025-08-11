@@ -1,0 +1,9 @@
+{
+  "unstable": ["cron"],
+  "tasks": {
+    "start": "deno run --allow-env --allow-net --unstable-cron cron.ts",
+    "dev": "deno run --allow-env --allow-net --unstable-cron --watch cron.ts",
+    "test-sync": "LOCAL_RUN=true deno run --allow-env --allow-net --allow-read DB2-DB3.ts",
+    "serve": "deno run --allow-env --allow-net DB2-DB3.ts"
+  }
+}
